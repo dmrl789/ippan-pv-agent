@@ -474,7 +474,7 @@ fn cmd_export(bundle: &Path, format: &str, out: &Path) -> Result<()> {
     println!("schema_version:   {}", v1.schema_version);
     println!(
         "pack (derived):   ep-pv-{}",
-        &commitment_hex_prefix(&v1.hashes.commitment_hash)
+        commitment_hex_prefix(&v1.hashes.commitment_hash)
     );
     println!("asset_ref:        {}", v1.plant.asset_ref);
     println!("data_hash:        {}", v1.hashes.data_hash);

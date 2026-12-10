@@ -14,6 +14,7 @@ pub mod errors;
 pub mod events;
 pub mod hashing;
 pub mod inspect;
+pub mod native_anchor;
 pub mod signing;
 pub mod telemetry;
 pub mod verify;

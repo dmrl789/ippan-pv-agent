@@ -328,10 +328,7 @@ pub fn should_attach(
             return Ok(true);
         }
         let cutoff = interval_start - chrono::Duration::minutes(lookback_minutes);
-        if end >= cutoff && end < interval_start {
-            return Ok(true);
-        }
-        Ok(false)
+        Ok(end >= cutoff && end < interval_start)
     } else {
         Ok(started <= interval_end)
     }

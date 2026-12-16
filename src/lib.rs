@@ -16,6 +16,7 @@ pub mod hashing;
 pub mod inspect;
 pub mod native_anchor;
 pub mod signing;
+pub mod source_delivery;
 pub mod telemetry;
 pub mod verify;
 
